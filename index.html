@@ -1,814 +1,864 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=32" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>محمد الصليبي | معلم خصوصي</title>
-    <meta name="description" content="خدمات تعليم خصوصي متميزة في الرياضيات والعلوم واللغة الإنجليزية. تعلم مخصص لتحقيق التميز الأكاديمي." />
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Social OpenGraph Metadata -->
-    <meta property="og:image" content="https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=800" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=800" />
 
-    <!-- Tailwind Play CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              primary: {
-                50: '#f0f9ff',
-                100: '#e0f2fe',
-                200: '#bae6fd',
-                300: '#7dd3fc',
-                400: '#38bdf8',
-                500: '#0ea5e9',
-                600: '#0284c7',
-                700: '#0369a1',
-                800: '#075985',
-                900: '#0c4a6e',
-              },
-              secondary: {
-                50: '#f8fafc',
-                100: '#f1f5f9',
-                200: '#e2e8f0',
-                300: '#cbd5e1',
-                400: '#94a3b8',
-                500: '#64748b',
-                600: '#475569',
-                700: '#334155',
-                800: '#1e293b',
-                900: '#0f172a',
-              },
-              accent: {
-                50: '#fdf4ff',
-                100: '#fae8ff',
-                200: '#f5d0fe',
-                300: '#f0abfc',
-                400: '#e879f9',
-                500: '#d946ef',
-                600: '#c026d3',
-                700: '#a21caf',
-                800: '#86198f',
-                900: '#701a75',
-              },
-              success: {
-                50: '#ecfdf5',
-                100: '#d1fae5',
-                200: '#a7f3d0',
-                300: '#6ee7b7',
-                400: '#34d399',
-                500: '#10b981',
-                600: '#059669',
-                700: '#047857',
-                800: '#065f46',
-                900: '#064e3b',
-              },
-              warm: {
-                50: '#fffbeb',
-                100: '#fef3c7',
-                200: '#fde68a',
-                300: '#fcd34d',
-                400: '#fbbf24',
-                500: '#f59e0b',
-                600: '#d97706',
-                700: '#b45309',
-                800: '#92400e',
-                900: '#78350f',
-              },
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محمد الصليبي | معلم خصوصي</title>
+  <meta name="description"
+    content="خدمات تعليم خصوصي متميزة في الرياضيات والعلوم واللغة الإنجليزية. تعلم مخصص لتحقيق التميز الأكاديمي." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Social OpenGraph Metadata -->
+  <meta property="og:image" content="images/avatar.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="images/avatar.webp" />
+
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e',
             },
-            fontFamily: {
-              sans: ['Tajawal', 'Cairo', 'system-ui', 'sans-serif'],
-              display: ['Cairo', 'Georgia', 'serif'],
+            secondary: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              400: '#94a3b8',
+              500: '#64748b',
+              600: '#475569',
+              700: '#334155',
+              800: '#1e293b',
+              900: '#0f172a',
             },
-            animation: {
-              'fade-in': 'fadeIn 0.6s ease-out',
-              'slide-up': 'slideUp 0.6s ease-out',
-              'slide-in-right': 'slideInRight 0.6s ease-out',
-              'scale-in': 'scaleIn 0.4s ease-out',
-              'float': 'float 6s ease-in-out infinite',
+            accent: {
+              50: '#fdf4ff',
+              100: '#fae8ff',
+              200: '#f5d0fe',
+              300: '#f0abfc',
+              400: '#e879f9',
+              500: '#d946ef',
+              600: '#c026d3',
+              700: '#a21caf',
+              800: '#86198f',
+              900: '#701a75',
             },
-            keyframes: {
-              fadeIn: {
-                '0%': { opacity: '0' },
-                '100%': { opacity: '1' },
-              },
-              slideUp: {
-                '0%': { opacity: '0', transform: 'translateY(20px)' },
-                '100%': { opacity: '1', transform: 'translateY(0)' },
-              },
-              slideInRight: {
-                '0%': { opacity: '0', transform: 'translateX(-20px)' },
-                '100%': { opacity: '1', transform: 'translateX(0)' },
-              },
-              scaleIn: {
-                '0%': { opacity: '0', transform: 'scale(0.95)' },
-                '100%': { opacity: '1', transform: 'scale(1)' },
-              },
-              float: {
-                '0%, 100%': { transform: 'translateY(0)' },
-                '50%': { transform: 'translateY(-10px)' },
-              },
+            success: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              300: '#6ee7b7',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+            },
+            warm: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              200: '#fde68a',
+              300: '#fcd34d',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+              800: '#92400e',
+              900: '#78350f',
+            },
+          },
+          fontFamily: {
+            sans: ['Tajawal', 'Cairo', 'system-ui', 'sans-serif'],
+            display: ['Cairo', 'Georgia', 'serif'],
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.6s ease-out',
+            'slide-up': 'slideUp 0.6s ease-out',
+            'slide-in-right': 'slideInRight 0.6s ease-out',
+            'scale-in': 'scaleIn 0.4s ease-out',
+            'float': 'float 6s ease-in-out infinite',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            },
+            slideUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            slideInRight: {
+              '0%': { opacity: '0', transform: 'translateX(-20px)' },
+              '100%': { opacity: '1', transform: 'translateX(0)' },
+            },
+            scaleIn: {
+              '0%': { opacity: '0', transform: 'scale(0.95)' },
+              '100%': { opacity: '1', transform: 'scale(1)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' },
             },
           },
         },
-      }
-    </script>
+      },
+    }
+  </script>
 
-    <!-- Custom base styling -->
-    <link rel="stylesheet" href="./style.css" />
-  </head>
-  <body class="min-h-screen bg-secondary-50 font-sans text-secondary-800">
-    <!-- Navigation -->
-    <nav class="hidden md:block fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="flex items-center justify-between h-16">
-          <button
-            data-scroll-to="home"
-            class="font-display text-xl font-semibold text-primary-700 hover:text-primary-600 transition-colors"
-          >
-            محمد الصليبي
+  <!-- Custom base styling -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body class="min-h-screen bg-secondary-50 font-sans text-secondary-800">
+  <!-- Navigation -->
+  <nav
+    class="hidden md:block fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16">
+        <button data-scroll-to="home"
+          class="font-display text-xl font-semibold text-primary-700 hover:text-primary-600 transition-colors">
+          محمد الصليبي
+        </button>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center space-x-8 space-x-reverse">
+          <button data-scroll-to="about"
+            class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">من
+            أنا</button>
+          <button data-scroll-to="gallery"
+            class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">معرض
+            الأجيال</button>
+          <button data-scroll-to="approach"
+            class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">منهجيتي</button>
+          <button data-scroll-to="testimonials"
+            class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">آراء
+            الطلاب</button>
+          <button data-scroll-to="qualifications"
+            class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">المؤلفات</button>
+          <button data-scroll-to="contact"
+            class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">تواصل
+            معي</button>
+          <button data-scroll-to="contact"
+            class="bg-primary-600 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-primary-700 transition-all hover:shadow-lg">
+            احجز حصة الآن
           </button>
+        </div>
+      </div>
+    </div>
+  </nav>
 
-          <!-- Desktop Navigation -->
-          <div class="hidden md:flex items-center space-x-8 space-x-reverse">
-            <button data-scroll-to="about" class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">من أنا</button>
-            <button data-scroll-to="gallery" class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">معرض الأجيال</button>
-            <button data-scroll-to="approach" class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">منهجيتي</button>
-            <button data-scroll-to="testimonials" class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">آراء الطلاب</button>
-            <button data-scroll-to="qualifications" class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">المؤلفات</button>
-            <button data-scroll-to="contact" class="desktop-nav-link text-sm font-medium transition-colors text-secondary-600 hover:text-primary-600">تواصل معي</button>
-            <button
-              data-scroll-to="contact"
-              class="bg-primary-600 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-primary-700 transition-all hover:shadow-lg"
-            >
-              احجز حصة الآن
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
+    <div class="absolute inset-0 bg-gradient-to-br from-primary-50 via-white to-secondary-50"></div>
+    <div class="absolute top-20 left-0 w-72 h-72 bg-primary-100 rounded-full blur-3xl opacity-60 animate-float"></div>
+    <div class="absolute bottom-20 right-0 w-96 h-96 bg-warm-100 rounded-full blur-3xl opacity-40 animate-float"
+      style="animation-delay: -3s;"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-20">
+      <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+        <div class="order-2 md:order-1 text-center md:text-right">
+          <div
+            class="inline-block px-4 py-2 bg-primary-100 rounded-full text-primary-700 text-sm font-medium mb-6 animate-fade-in">
+            موثوق من أكثر من 2000 طالب وطالبة
+          </div>
+          <h1
+            class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-secondary-900 leading-tight mb-6 animate-slide-up">
+            أطلق العنان لقدراتك
+            <span class="text-primary-600 block mt-2">الأكاديمية المتميزة</span>
+          </h1>
+          <p class="text-lg sm:text-xl text-secondary-600 mb-8 leading-relaxed animate-slide-up"
+            style="animation-delay: 0.1s;">
+            تعليم خصوصي مخصص يتكيف مع أسلوب تعلمك. معاً سنبني الثقة ونحقق نتائج استثنائية تفوق التوقعات.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start animate-slide-up"
+            style="animation-delay: 0.2s;">
+            <button data-scroll-to="contact"
+              class="bg-primary-600 text-white px-8 py-4 rounded-full font-medium hover:bg-primary-700 transition-all hover:shadow-xl hover:scale-105 flex items-center justify-center gap-2">
+              ابدأ رحلتك الآن
+              <i data-lucide="arrow-left" class="w-5 h-5"></i>
+            </button>
+            <button data-scroll-to="gallery"
+              class="border-2 border-secondary-300 text-secondary-700 px-8 py-4 rounded-full font-medium hover:border-primary-600 hover:text-primary-600 transition-all">
+              معرض الأجيال
             </button>
           </div>
         </div>
-      </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section
-      id="home"
-      class="min-h-screen flex items-center justify-center relative overflow-hidden pt-16"
-    >
-      <div class="absolute inset-0 bg-gradient-to-br from-primary-50 via-white to-secondary-50"></div>
-      <div class="absolute top-20 left-0 w-72 h-72 bg-primary-100 rounded-full blur-3xl opacity-60 animate-float"></div>
-      <div class="absolute bottom-20 right-0 w-96 h-96 bg-warm-100 rounded-full blur-3xl opacity-40 animate-float" style="animation-delay: -3s;"></div>
-
-      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-20">
-        <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
-          <div class="order-2 md:order-1 text-center md:text-right">
-            <div class="inline-block px-4 py-2 bg-primary-100 rounded-full text-primary-700 text-sm font-medium mb-6 animate-fade-in">
-              موثوق من أكثر من 200 طالب وطالبة
+        <div class="order-1 md:order-2 flex justify-center animate-scale-in">
+          <div class="relative">
+            <div
+              class="w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden shadow-2xl border-4 border-white">
+              <img src="images/avatar.webp" alt="محمد الصليبي - معلم خصوصي" class="w-full h-full object-cover" />
             </div>
-            <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-secondary-900 leading-tight mb-6 animate-slide-up">
-              أطلق العنان لقدراتك
-              <span class="text-primary-600 block mt-2">الأكاديمية المتميزة</span>
-            </h1>
-            <p class="text-lg sm:text-xl text-secondary-600 mb-8 leading-relaxed animate-slide-up" style="animation-delay: 0.1s;">
-              تعليم خصوصي مخصص يتكيف مع أسلوب تعلمك. معاً سنبني الثقة ونحقق نتائج استثنائية تفوق التوقعات.
-            </p>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start animate-slide-up" style="animation-delay: 0.2s;">
-              <button
-                data-scroll-to="contact"
-                class="bg-primary-600 text-white px-8 py-4 rounded-full font-medium hover:bg-primary-700 transition-all hover:shadow-xl hover:scale-105 flex items-center justify-center gap-2"
-              >
-                ابدأ رحلتك الآن
-                <i data-lucide="arrow-left" class="w-5 h-5"></i>
-              </button>
-              <button
-                data-scroll-to="gallery"
-                class="border-2 border-secondary-300 text-secondary-700 px-8 py-4 rounded-full font-medium hover:border-primary-600 hover:text-primary-600 transition-all"
-              >
-                معرض الأجيال
-              </button>
-            </div>
-          </div>
-
-          <div class="order-1 md:order-2 flex justify-center animate-scale-in">
-            <div class="relative">
-              <div class="w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden shadow-2xl border-4 border-white">
-                <img
-                  src="https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=800"
-                  alt="محمد الصليبي - معلم خصوصي"
-                  class="w-full h-full object-cover"
-                />
-              </div>
-              <div class="absolute -bottom-4 -left-4 bg-white rounded-2xl shadow-xl p-4 animate-float">
-                <div class="flex items-center gap-2">
-                  <div class="w-12 h-12 bg-success-100 rounded-full flex items-center justify-center">
-                    <i data-lucide="award" class="w-6 h-6 text-success-600"></i>
-                  </div>
-                  <div>
-                    <p class="font-semibold text-secondary-900">خبرة 15+ عاماً</p>
-                    <p class="text-sm text-secondary-500">في التدريس</p>
-                  </div>
+            <!-- Floating Card 1 (Bottom Left) -->
+            <div
+              class="absolute hidden sm:flex sm:bottom-20 sm:-left-24 lg:bottom-28 lg:-left-36 bg-white rounded-2xl shadow-xl p-4 animate-float">
+              <div class="flex items-center gap-2">
+                <div class="w-12 h-12 bg-success-100 rounded-full flex items-center justify-center">
+                  <i data-lucide="award" class="w-6 h-6 text-success-600"></i>
+                </div>
+                <div>
+                  <p class="font-semibold text-secondary-900">خبرة 15+ عاماً</p>
+                  <p class="text-sm text-secondary-500">في التدريس</p>
                 </div>
               </div>
-              <div class="absolute -top-2 -right-4 bg-white rounded-2xl shadow-xl p-4 animate-float" style="animation-delay: -2s;">
-                <div class="flex items-center gap-2">
-                  <div class="w-12 h-12 bg-warm-100 rounded-full flex items-center justify-center">
-                    <i data-lucide="star" class="w-6 h-6 text-warm-600"></i>
-                  </div>
-                  <div>
-                    <p class="font-semibold text-secondary-900">4.9/5</p>
-                    <p class="text-sm text-secondary-500">تقييم الطلاب</p>
-                  </div>
+            </div>
+            <!-- Floating Card 2 (Top Right) -->
+            <div
+              class="absolute hidden sm:flex sm:top-20 sm:-right-24 lg:top-28 lg:-right-36 bg-white rounded-2xl shadow-xl p-4 animate-float"
+              style="animation-delay: -2s;">
+              <div class="flex items-center gap-2">
+                <div class="w-12 h-12 bg-warm-100 rounded-full flex items-center justify-center">
+                  <i data-lucide="star" class="w-6 h-6 text-warm-600"></i>
+                </div>
+                <div>
+                  <p class="font-semibold text-secondary-900">4.9/5</p>
+                  <p class="text-sm text-secondary-500">تقييم الطلاب</p>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
+    </div>
 
-      <button
-        data-scroll-to="about"
-        class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-secondary-400 hover:text-primary-600 transition-colors"
-      >
-        <i data-lucide="chevron-down" class="w-8 h-8"></i>
-      </button>
-    </section>
+    <button data-scroll-to="about"
+      class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-secondary-400 hover:text-primary-600 transition-colors">
+      <i data-lucide="chevron-down" class="w-8 h-8"></i>
+    </button>
+  </section>
 
-    <!-- About Section -->
-    <section id="about" class="py-20 md:py-32 bg-white relative overflow-hidden">
-      <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary-500 via-warm-400 to-success-500"></div>
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="reveal-on-scroll transition-all duration-700 opacity-0 translate-y-10">
-          <div class="text-center mb-16">
-            <p class="text-primary-600 font-medium mb-3 tracking-wider uppercase text-sm">لمحة عني</p>
-            <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-secondary-900 mb-6">
-              شغوف بنجاحكم وتفوقكم الأكاديمي
-            </h2>
-            <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
-          </div>
-
-          <div class="grid md:grid-cols-2 gap-12 items-center">
-            <div class="space-y-6">
-              <p class="text-lg text-secondary-600 leading-relaxed">
-                مع خبرة تمتد لأكثر من 15 عاماً في مجال التعليم، ساعدت مئات الطلاب على اكتشاف قدراتهم الحقيقية وتطويرها. يدمج أسلوبي بين أساليب التدريس المثبتة علمياً والاهتمام الفردي المخصص لتلبية أسلوب التعلم الفريد لكل طالب.
-              </p>
-              <p class="text-lg text-secondary-600 leading-relaxed">
-                أؤمن بأن كل طالب قادر على التفوق إذا تلقى التوجيه الصحيح. وتتمثل رسالتي في تهيئة بيئة داعمة تشجع على طرح الأسئلة، وتحول الأخطاء إلى فرص للتعلم، وتحتفي بكل نجاح وإنجاز.
-              </p>
-              <div class="grid grid-cols-2 gap-6 pt-6">
-                <div class="p-6 bg-secondary-50 rounded-2xl">
-                  <p class="font-display text-4xl font-bold text-primary-600 mb-2">200+</p>
-                  <p class="text-secondary-600">طالب تم تدريسه</p>
-                </div>
-                <div class="p-6 bg-secondary-50 rounded-2xl">
-                  <p class="font-display text-4xl font-bold text-primary-600 mb-2">95%</p>
-                  <p class="text-secondary-600">نسبة النجاح</p>
-                </div>
-                <div class="p-6 bg-secondary-50 rounded-2xl">
-                  <p class="font-display text-4xl font-bold text-primary-600 mb-2">15+</p>
-                  <p class="text-secondary-600">عاماً من الخبرة</p>
-                </div>
-                <div class="p-6 bg-secondary-50 rounded-2xl">
-                  <p class="font-display text-4xl font-bold text-primary-600 mb-2">4.9</p>
-                  <p class="text-secondary-600">متوسط التقييم</p>
-                </div>
-              </div>
-            </div>
-            <div class="relative">
-              <div class="rounded-3xl overflow-hidden shadow-2xl">
-                <img
-                  src="https://images.pexels.com/photos/5212345/pexels-photo-5212345.jpeg?auto=compress&cs=tinysrgb&w=800"
-                  alt="بيئة تعليمية تفاعلية"
-                  class="w-full h-96 md:h-[500px] object-cover"
-                />
-              </div>
-              <div class="absolute -bottom-6 -right-6 bg-primary-600 text-white p-6 rounded-2xl shadow-xl">
-                <p class="font-display text-2xl font-bold">ماجستير التربية، كامبريدج</p>
-                <p class="text-primary-100 text-sm mt-1">درجة الماجستير في التعليم</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Photo Gallery Section -->
-    <section id="gallery" class="py-20 md:py-32 bg-gradient-to-b from-secondary-50 to-white">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="reveal-on-scroll text-center mb-16 transition-all duration-700 opacity-0 translate-y-10">
-          <p class="text-primary-600 font-medium mb-3 tracking-wider uppercase text-sm">أجيال النجاح</p>
+  <!-- About Section -->
+  <section id="about" class="py-20 md:py-32 bg-white relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary-500 via-warm-400 to-success-500"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="reveal-on-scroll transition-all duration-700 opacity-0 translate-y-10">
+        <div class="text-center mb-16">
+          <p class="text-primary-600 font-medium mb-3 tracking-wider uppercase text-sm">لمحة عني</p>
           <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-secondary-900 mb-6">
-            قصص نجاح مصورة من أجيالنا المتعاقبة
+            شغوف بنجاحكم وتفوقكم الأكاديمي
           </h2>
           <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
         </div>
 
-        <!-- Gallery Slider (Desktop Grid, Mobile Auto-rotating Slideshow) -->
-        <div class="relative overflow-hidden reveal-on-scroll opacity-0 translate-y-10" id="gallery-carousel">
-          <div class="flex md:grid md:grid-cols-4 gap-0 md:gap-8 transition-transform duration-700 ease-in-out" id="gallery-track" style="transform: translateX(0%);">
-            <!-- Card 1 -->
-            <div class="w-full flex-shrink-0 px-4 md:px-0 md:w-auto md:flex-shrink-1">
-              <div class="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer h-full">
-                <div class="relative overflow-hidden aspect-square">
-                  <img
-                    src="https://images.pexels.com/photos/1438081/pexels-photo-1438081.jpeg?auto=compress&cs=tinysrgb&w=800"
-                    alt="جلسة دراسة جماعية لمادة الرياضيات"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                  <div class="absolute inset-0 bg-gradient-to-t from-secondary-900/80 via-secondary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                    <p class="text-white text-sm font-medium">دفعة 2023 - التميز العلمي</p>
-                  </div>
-                </div>
-                <div class="p-6">
-                  <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">جلسة دراسة جماعية لمادة الرياضيات</h3>
-                  <p class="text-secondary-600 text-sm leading-relaxed">طلاب الثانوية العامة خلال التحضير للاختبارات النهائية وتطوير مهارات حل المسائل المعقدة.</p>
-                </div>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="space-y-6">
+            <p class="text-lg text-secondary-600 leading-relaxed">
+              مع خبرة تمتد لأكثر من 15 عاماً في مجال التعليم، ساعدت مئات الطلاب على اكتشاف قدراتهم الحقيقية وتطويرها.
+              يدمج أسلوبي بين أساليب التدريس المثبتة علمياً والاهتمام الفردي المخصص لتلبية أسلوب التعلم الفريد لكل طالب.
+            </p>
+            <p class="text-lg text-secondary-600 leading-relaxed">
+              أؤمن بأن كل طالب قادر على التفوق إذا تلقى التوجيه الصحيح. وتتمثل رسالتي في تهيئة بيئة داعمة تشجع على طرح
+              الأسئلة، وتحول الأخطاء إلى فرص للتعلم، وتحتفي بكل نجاح وإنجاز.
+            </p>
+            <div class="grid grid-cols-2 gap-6 pt-6">
+              <div class="p-6 bg-secondary-50 rounded-2xl">
+                <p class="font-display text-4xl font-bold text-primary-600 mb-2">2000+</p>
+                <p class="text-secondary-600">طالب تم تدريسه</p>
+              </div>
+              <div class="p-6 bg-secondary-50 rounded-2xl">
+                <p class="font-display text-4xl font-bold text-primary-600 mb-2">95%</p>
+                <p class="text-secondary-600">نسبة النجاح</p>
+              </div>
+              <div class="p-6 bg-secondary-50 rounded-2xl">
+                <p class="font-display text-4xl font-bold text-primary-600 mb-2">15+</p>
+                <p class="text-secondary-600">عاماً من الخبرة</p>
+              </div>
+              <div class="p-6 bg-secondary-50 rounded-2xl">
+                <p class="font-display text-4xl font-bold text-primary-600 mb-2">4.9</p>
+                <p class="text-secondary-600">متوسط التقييم</p>
               </div>
             </div>
+          </div>
+          <div class="relative">
+            <div class="rounded-3xl overflow-hidden shadow-2xl">
+              <img src="images/in-class.webp" alt="بيئة تعليمية تفاعلية"
+                class="w-full h-96 md:h-[500px] object-cover" />
+            </div>
+            <div class="absolute -bottom-6 -right-6 bg-primary-600 text-white p-6 rounded-2xl shadow-xl">
+              <p class="font-display text-2xl font-bold">بكالوريوس التربية و كيمياء</p>
+              <p class="text-primary-100 text-sm mt-1">جامعة الاقصى في غزة</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            <!-- Card 2 -->
-            <div class="w-full flex-shrink-0 px-4 md:px-0 md:w-auto md:flex-shrink-1">
-              <div class="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer h-full">
-                <div class="relative overflow-hidden aspect-square">
-                  <img
-                    src="https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&cs=tinysrgb&w=800"
-                    alt="تخرج الطالبة إيملي وتفوقها"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                  <div class="absolute inset-0 bg-gradient-to-t from-secondary-900/80 via-secondary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                    <p class="text-white text-sm font-medium">دفعة 2022 - النجاح والتفوق</p>
-                  </div>
-                </div>
-                <div class="p-6">
-                  <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">تخرج الطالبة إيملي وتفوقها</h3>
-                  <p class="text-secondary-600 text-sm leading-relaxed">حققت الطالبة إيملي المركز الأول وحصلت على تقدير ممتاز بعد عام من المتابعة المكثفة.</p>
+  <!-- Photo Gallery Section -->
+  <section id="gallery" class="py-20 md:py-32 bg-gradient-to-b from-secondary-50 to-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="reveal-on-scroll text-center mb-16 transition-all duration-700 opacity-0 translate-y-10">
+        <p class="text-primary-600 font-medium mb-3 tracking-wider uppercase text-sm">أجيال النجاح</p>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-secondary-900 mb-6">
+          قصص نجاح مصورة من أجيالنا المتعاقبة
+        </h2>
+        <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
+      </div>
+
+      <!-- Gallery Slider (Desktop Grid, Mobile Auto-rotating Slideshow) -->
+      <div class="relative overflow-hidden reveal-on-scroll opacity-0 translate-y-10" id="gallery-carousel">
+        <div class="flex md:grid md:grid-cols-4 gap-0 md:gap-8 transition-transform duration-700 ease-in-out"
+          id="gallery-track" style="transform: translateX(0%);">
+          <!-- Card 1 -->
+          <div class="w-full flex-shrink-0 px-4 md:px-0 md:w-auto md:flex-shrink-1">
+            <div
+              class="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer h-full">
+              <div class="relative overflow-hidden aspect-square">
+                <img src="images/teachers.webp" alt="الاجتماع التحضيري بالتعاون مع طاقتنا المميز"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-secondary-900/80 via-secondary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                  <p class="text-white text-sm font-medium">الاجتماع التحضيري بالتعاون مع طاقمنا المميز</p>
                 </div>
               </div>
-            </div>
-
-            <!-- Card 3 -->
-            <div class="w-full flex-shrink-0 px-4 md:px-0 md:w-auto md:flex-shrink-1">
-              <div class="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer h-full">
-                <div class="relative overflow-hidden aspect-square">
-                  <img
-                    src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg?auto=compress&cs=tinysrgb&w=800"
-                    alt="شرح تطبيقي لمادة الفيزياء"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                  <div class="absolute inset-0 bg-gradient-to-t from-secondary-900/80 via-secondary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                    <p class="text-white text-sm font-medium">دفعة 2021 - القبول الجامعي</p>
-                  </div>
-                </div>
-                <div class="p-6">
-                  <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">شرح تطبيقي لمادة الفيزياء</h3>
-                  <p class="text-secondary-600 text-sm leading-relaxed">استخدام أساليب تفاعلية لتبسيط المفاهيم الفيزيائية المعقدة للطلاب قبل الالتحاق بالجامعة.</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Card 4 -->
-            <div class="w-full flex-shrink-0 px-4 md:px-0 md:w-auto md:flex-shrink-1">
-              <div class="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer h-full">
-                <div class="relative overflow-hidden aspect-square">
-                  <img
-                    src="https://images.pexels.com/photos/7944038/pexels-photo-7944038.jpeg?auto=compress&cs=tinysrgb&w=800"
-                    alt="احتفال طلاب دفعة 2024 بتخرجهم"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                  <div class="absolute inset-0 bg-gradient-to-t from-secondary-900/80 via-secondary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                    <p class="text-white text-sm font-medium">دفعة 2024 - المستقبل الواعد</p>
-                  </div>
-                </div>
-                <div class="p-6">
-                  <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">احتفال طلاب دفعة 2024 بتخرجهم</h3>
-                  <p class="text-secondary-600 text-sm leading-relaxed">فرحة الطلاب بعد تحقيق نتائج استثنائية وقبولهم في أفضل كليات الهندسة والعلوم.</p>
-                </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">الاجتماع التحضيري بالتعاون مع
+                  طاقمنا
+                  المميزة</h3>
+                <p class="text-secondary-600 text-sm leading-relaxed">لقاءات دورية ونقاشات مستمرة مع نخبة من الأكاديميين
+                  لتطوير الخطط الدراسية وتقديم أفضل تجربة تعليمية لطلابنا.</p>
               </div>
             </div>
           </div>
 
-          <!-- Carousel Indicators (Mobile Only) -->
-          <div class="flex justify-center gap-2 mt-8 md:hidden" id="gallery-dots">
-            <button class="w-3 h-3 rounded-full bg-primary-600 transition-colors" data-slide="0" aria-label="Slide 1"></button>
-            <button class="w-3 h-3 rounded-full bg-secondary-300 transition-colors" data-slide="1" aria-label="Slide 2"></button>
-            <button class="w-3 h-3 rounded-full bg-secondary-300 transition-colors" data-slide="2" aria-label="Slide 3"></button>
-            <button class="w-3 h-3 rounded-full bg-secondary-300 transition-colors" data-slide="3" aria-label="Slide 4"></button>
+          <!-- Card 2 -->
+          <div class="w-full flex-shrink-0 px-4 md:px-0 md:w-auto md:flex-shrink-1">
+            <div
+              class="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer h-full">
+              <div class="relative overflow-hidden aspect-square">
+                <img src="images/student-groups/2008-group.webp" alt="تخرج الطالبة إيملي وتفوقها"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-secondary-900/80 via-secondary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                  <p class="text-white text-sm font-medium">دفعة 2008 - دفعة التحدي</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">دفعة 2008 - جيل التحدي والتميز
+                </h3>
+                <p class="text-secondary-600 text-sm leading-relaxed">فرحة وفخر طلابنا من جيل 2008 بعد رحلة طويلة من
+                  المثابرة والاجتهاد، محققين نتائج استثنائية تعكس عزمهم وتفوقهم الأكاديمي.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="w-full flex-shrink-0 px-4 md:px-0 md:w-auto md:flex-shrink-1">
+            <div
+              class="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer h-full">
+              <div class="relative overflow-hidden aspect-square">
+                <img src="images/student-groups/boys-group.webp" alt="شرح تطبيقي لمادة الفيزياء"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-secondary-900/80 via-secondary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                  <p class="text-white text-sm font-medium">دفعة شباب 2008</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">دفعة شباب 2008 - طموح بلا حدود
+                </h3>
+                <p class="text-secondary-600 text-sm leading-relaxed">مجموعات دراسية تفاعلية مخصصة لشباب جيل 2008، حيث
+                  نركز على تعزيز مهارات التفكير العلمي وبناء أساس متين للتفوق في المواد العلمية.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="w-full flex-shrink-0 px-4 md:px-0 md:w-auto md:flex-shrink-1">
+            <div
+              class="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer h-full">
+              <div class="relative overflow-hidden aspect-square">
+                <img src="images/student-groups/group.webp" alt="احتفال طلاب دفعة 2024 بتخرجهم"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-secondary-900/80 via-secondary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                  <p class="text-white text-sm font-medium">تكريم طاقمنا المميز من قبل الطلبة</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">تكريم طاقمنا المميز من قبل الطلبة
+                </h3>
+                <p class="text-secondary-600 text-sm leading-relaxed">لمسة وفاء وتقدير من طلابنا الأعزاء لطاقمنا
+                  التعليمي في نهاية العام الدراسي، تعبيراً عن شكرهم للجهود المخلصة والدعم المستمر.</p>
+              </div>
+            </div>
           </div>
         </div>
 
-        <!-- CTA block -->
-        <div class="reveal-on-scroll mt-12 bg-gradient-to-r from-primary-600 to-primary-700 rounded-3xl p-8 md:p-12 text-white text-center transition-all duration-700 opacity-0 translate-y-10">
-          <h3 class="font-display text-2xl md:text-3xl font-bold mb-4">هل تريد الانضمام إلى قصة نجاحنا القادمة؟</h3>
-          <p class="text-primary-100 mb-6 max-w-2xl mx-auto">
-            أقدم استشارات وتوجيهات دراسية مجانية لمساعدة الطلاب على تحديد أهدافهم والبدء في مسار التميز. دعنا نناقش احتياجاتك الخاصة.
+        <!-- Carousel Indicators (Mobile Only) -->
+        <div class="flex justify-center gap-2 mt-8 md:hidden" id="gallery-dots">
+          <button class="w-3 h-3 rounded-full bg-primary-600 transition-colors" data-slide="0"
+            aria-label="Slide 1"></button>
+          <button class="w-3 h-3 rounded-full bg-secondary-300 transition-colors" data-slide="1"
+            aria-label="Slide 2"></button>
+          <button class="w-3 h-3 rounded-full bg-secondary-300 transition-colors" data-slide="2"
+            aria-label="Slide 3"></button>
+          <button class="w-3 h-3 rounded-full bg-secondary-300 transition-colors" data-slide="3"
+            aria-label="Slide 4"></button>
+        </div>
+      </div>
+
+      <!-- CTA block -->
+      <div
+        class="reveal-on-scroll mt-12 bg-gradient-to-r from-primary-600 to-primary-700 rounded-3xl p-8 md:p-12 text-white text-center transition-all duration-700 opacity-0 translate-y-10">
+        <h3 class="font-display text-2xl md:text-3xl font-bold mb-4">هل تريد الانضمام إلى قصة نجاحنا القادمة؟</h3>
+        <p class="text-primary-100 mb-6 max-w-2xl mx-auto">
+          أقدم استشارات وتوجيهات دراسية مجانية لمساعدة الطلاب على تحديد أهدافهم والبدء في مسار التميز. دعنا نناقش
+          احتياجاتك الخاصة.
+        </p>
+        <button data-scroll-to="contact"
+          class="bg-white text-primary-600 px-8 py-3 rounded-full font-medium hover:bg-primary-50 transition-all inline-flex items-center gap-2">
+          تواصل معي الآن
+          <i data-lucide="arrow-left" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach Section -->
+  <section id="approach" class="py-20 md:py-32 bg-white overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="reveal-on-scroll text-center mb-16 transition-all duration-700 opacity-0 translate-y-10">
+        <p class="text-primary-600 font-medium mb-3 tracking-wider uppercase text-sm">منهجية العمل</p>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-secondary-900 mb-6">
+          كيف نعمل معاً لتحقيق النجاح؟
+        </h2>
+        <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Step 1 -->
+        <div class="reveal-on-scroll relative transition-all duration-700 opacity-0 translate-y-10"
+          style="transition-delay: 0ms;">
+          <div class="bg-secondary-50 rounded-3xl p-8 h-full hover:bg-primary-50 transition-colors group">
+            <div class="flex items-center gap-4 mb-4 md:mb-0 md:block">
+              <div
+                class="w-10 h-10 bg-primary-600 text-white rounded-full flex items-center justify-center font-display font-bold text-base shrink-0 md:absolute md:-top-4 md:right-8 md:w-12 md:h-12 md:text-lg">
+                01</div>
+              <div
+                class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shadow-sm group-hover:shadow-md transition-shadow shrink-0 md:w-14 md:h-14 md:mt-6 md:mb-6">
+                <i data-lucide="target" class="w-6 h-6 md:w-7 md:h-7 text-primary-600"></i>
+              </div>
+            </div>
+            <div>
+              <h3 class="font-display text-xl font-semibold text-secondary-900 mb-4">التقييم والفهم</h3>
+              <p class="text-secondary-600 leading-relaxed">نبدأ بتقييم شامل لتحديد نقاط القوة والضعف والتعرف على أسلوب
+                التعلم المفضل لدى الطالب.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="reveal-on-scroll relative transition-all duration-700 opacity-0 translate-y-10"
+          style="transition-delay: 150ms;">
+          <div class="bg-secondary-50 rounded-3xl p-8 h-full hover:bg-primary-50 transition-colors group">
+            <div class="flex items-center gap-4 mb-4 md:mb-0 md:block">
+              <div
+                class="w-10 h-10 bg-primary-600 text-white rounded-full flex items-center justify-center font-display font-bold text-base shrink-0 md:absolute md:-top-4 md:right-8 md:w-12 md:h-12 md:text-lg">
+                02</div>
+              <div
+                class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shadow-sm group-hover:shadow-md transition-shadow shrink-0 md:w-14 md:h-14 md:mt-6 md:mb-6">
+                <i data-lucide="heart" class="w-6 h-6 md:w-7 md:h-7 text-primary-600"></i>
+              </div>
+            </div>
+            <div>
+              <h3 class="font-display text-xl font-semibold text-secondary-900 mb-4">التخصيص والتخطيط</h3>
+              <p class="text-secondary-600 leading-relaxed">بناءً على نتائج التقييم، نضع خطة تعليمية مخصصة ومصممة بدقة
+                لتلبية الأهداف الفردية لكل طالب.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="reveal-on-scroll relative transition-all duration-700 opacity-0 translate-y-10"
+          style="transition-delay: 300ms;">
+          <div class="bg-secondary-50 rounded-3xl p-8 h-full hover:bg-primary-50 transition-colors group">
+            <div class="flex items-center gap-4 mb-4 md:mb-0 md:block">
+              <div
+                class="w-10 h-10 bg-primary-600 text-white rounded-full flex items-center justify-center font-display font-bold text-base shrink-0 md:absolute md:-top-4 md:right-8 md:w-12 md:h-12 md:text-lg">
+                03</div>
+              <div
+                class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shadow-sm group-hover:shadow-md transition-shadow shrink-0 md:w-14 md:h-14 md:mt-6 md:mb-6">
+                <i data-lucide="award" class="w-6 h-6 md:w-7 md:h-7 text-primary-600"></i>
+              </div>
+            </div>
+            <div>
+              <h3 class="font-display text-xl font-semibold text-secondary-900 mb-4">الإنجاز والتفوق</h3>
+              <p class="text-secondary-600 leading-relaxed">من خلال المتابعة الدورية وتتبع مستوى التقدم، نعمل معاً على
+                التمكن التام من المواد والاحتفاء بكل إنجاز.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Stats -->
+      <div
+        class="reveal-on-scroll mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 transition-all duration-700 opacity-0 translate-y-10"
+        style="transition-delay: 500ms;">
+        <div class="text-center p-6">
+          <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i data-lucide="clock" class="w-6 h-6 text-primary-600"></i>
+          </div>
+          <p class="font-semibold text-secondary-900">مرونة تامة</p>
+          <p class="text-sm text-secondary-500">جدولة مرنة للحصص</p>
+        </div>
+
+        <div class="text-center p-6">
+          <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i data-lucide="users" class="w-6 h-6 text-primary-600"></i>
+          </div>
+          <p class="font-semibold text-secondary-900">فردي أو جماعي</p>
+          <p class="text-sm text-secondary-500">خيارات تناسب الجميع</p>
+        </div>
+
+        <div class="text-center p-6">
+          <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i data-lucide="map-pin" class="w-6 h-6 text-primary-600"></i>
+          </div>
+          <p class="font-semibold text-secondary-900">حضوري أو عن بعد</p>
+          <p class="text-sm text-secondary-500">حسب اختيارك</p>
+        </div>
+
+        <div class="text-center p-6">
+          <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i data-lucide="check-circle" class="w-6 h-6 text-primary-600"></i>
+          </div>
+          <p class="font-semibold text-secondary-900">60-90 دقيقة</p>
+          <p class="text-sm text-secondary-500">مدة الجلسة التعليمية</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-20 md:py-32 bg-secondary-900 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-0 left-0 w-96 h-96 bg-primary-500 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-0 right-0 w-96 h-96 bg-warm-500 rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+      <div class="reveal-on-scroll text-center mb-16 transition-all duration-700 opacity-0 translate-y-10">
+        <p class="text-primary-400 font-medium mb-3 tracking-wider uppercase text-sm">شهادات نفخر بها</p>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">
+          ماذا يقول طلابنا وعائلاتهم؟
+        </h2>
+        <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Testimonial 1 -->
+        <div
+          class="reveal-on-scroll bg-secondary-800 rounded-3xl p-8 transition-all duration-700 opacity-0 translate-y-10"
+          style="transition-delay: 0ms;">
+          <i data-lucide="quote" class="w-10 h-10 text-primary-500 mb-4 opacity-50"></i>
+          <p class="text-secondary-200 mb-6 leading-relaxed italic text-sm">
+            "أقف عاجزة أمام الكلمات، فكل شكر يبدو صغيراً أمام ما قدمته لي. كنت السند حين شعرت أن الطريق ثقيل، وآمنت بي
+            في لحظات شككت فيها بنفسي. إن وصلت إلى ما أحلم به يوماً، فبفضل الله ثم دعمك المستمر لي. شكراً لأنك كنت أباً
+            ومعلماً."
           </p>
-          <button
-            data-scroll-to="contact"
-            class="bg-white text-primary-600 px-8 py-3 rounded-full font-medium hover:bg-primary-50 transition-all inline-flex items-center gap-2"
-          >
-            تواصل معي الآن
-            <i data-lucide="arrow-left" class="w-5 h-5"></i>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Approach Section -->
-    <section id="approach" class="py-20 md:py-32 bg-white overflow-hidden">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="reveal-on-scroll text-center mb-16 transition-all duration-700 opacity-0 translate-y-10">
-          <p class="text-primary-600 font-medium mb-3 tracking-wider uppercase text-sm">منهجية العمل</p>
-          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-secondary-900 mb-6">
-            كيف نعمل معاً لتحقيق النجاح؟
-          </h2>
-          <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-8">
-          <!-- Step 1 -->
-          <div class="reveal-on-scroll relative transition-all duration-700 opacity-0 translate-y-10" style="transition-delay: 0ms;">
-            <div class="bg-secondary-50 rounded-3xl p-8 h-full hover:bg-primary-50 transition-colors group">
-              <div class="absolute -top-4 right-8 w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center font-display font-bold text-lg">01</div>
-              <div class="pt-6">
-                <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-6 shadow-sm group-hover:shadow-md transition-shadow">
-                  <i data-lucide="target" class="w-7 h-7 text-primary-600"></i>
-                </div>
-                <h3 class="font-display text-xl font-semibold text-secondary-900 mb-4">التقييم والفهم</h3>
-                <p class="text-secondary-600 leading-relaxed">نبدأ بتقييم شامل لتحديد نقاط القوة والضعف والتعرف على أسلوب التعلم المفضل لدى الطالب.</p>
-              </div>
-            </div>
+          <div class="flex items-center gap-1 mb-4">
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
           </div>
-
-          <!-- Step 2 -->
-          <div class="reveal-on-scroll relative transition-all duration-700 opacity-0 translate-y-10" style="transition-delay: 150ms;">
-            <div class="bg-secondary-50 rounded-3xl p-8 h-full hover:bg-primary-50 transition-colors group">
-              <div class="absolute -top-4 right-8 w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center font-display font-bold text-lg">02</div>
-              <div class="pt-6">
-                <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-6 shadow-sm group-hover:shadow-md transition-shadow">
-                  <i data-lucide="heart" class="w-7 h-7 text-primary-600"></i>
-                </div>
-                <h3 class="font-display text-xl font-semibold text-secondary-900 mb-4">التخصيص والتخطيط</h3>
-                <p class="text-secondary-600 leading-relaxed">بناءً على نتائج التقييم، نضع خطة تعليمية مخصصة ومصممة بدقة لتلبية الأهداف الفردية لكل طالب.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Step 3 -->
-          <div class="reveal-on-scroll relative transition-all duration-700 opacity-0 translate-y-10" style="transition-delay: 300ms;">
-            <div class="bg-secondary-50 rounded-3xl p-8 h-full hover:bg-primary-50 transition-colors group">
-              <div class="absolute -top-4 right-8 w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center font-display font-bold text-lg">03</div>
-              <div class="pt-6">
-                <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-6 shadow-sm group-hover:shadow-md transition-shadow">
-                  <i data-lucide="award" class="w-7 h-7 text-primary-600"></i>
-                </div>
-                <h3 class="font-display text-xl font-semibold text-secondary-900 mb-4">الإنجاز والتفوق</h3>
-                <p class="text-secondary-600 leading-relaxed">من خلال المتابعة الدورية وتتبع مستوى التقدم، نعمل معاً على التمكن التام من المواد والاحتفاء بكل إنجاز.</p>
-              </div>
-            </div>
+          <div>
+            <p class="font-semibold text-white">خضرة</p>
+            <p class="text-secondary-400 text-sm">طالبة ثانوية عامة</p>
           </div>
         </div>
 
-        <!-- Quick Stats -->
-        <div class="reveal-on-scroll mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 transition-all duration-700 opacity-0 translate-y-10" style="transition-delay: 500ms;">
-          <div class="text-center p-6">
-            <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
-              <i data-lucide="clock" class="w-6 h-6 text-primary-600"></i>
-            </div>
-            <p class="font-semibold text-secondary-900">مرونة تامة</p>
-            <p class="text-sm text-secondary-500">جدولة مرنة للحصص</p>
+        <!-- Testimonial 2 -->
+        <div
+          class="reveal-on-scroll bg-secondary-800 rounded-3xl p-8 transition-all duration-700 opacity-0 translate-y-10"
+          style="transition-delay: 100ms;">
+          <i data-lucide="quote" class="w-10 h-10 text-primary-500 mb-4 opacity-50"></i>
+          <p class="text-secondary-200 mb-6 leading-relaxed italic text-sm">
+            "كنت بالنسبة لي أكثر من مجرد معلم، لقد علمتنا كيف نشعر بالأمان وكيف ندرك قيمتنا. شكراً لأنك معلم يشبه الأب
+            في لطفه وتفهمه وطريقته الجميلة. بعض الأشخاص لا ننساهم لأنهم جعلوا جزءاً منا يصبح أجمل، وكنتَ أحدهم."
+          </p>
+          <div class="flex items-center gap-1 mb-4">
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
           </div>
-
-          <div class="text-center p-6">
-            <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
-              <i data-lucide="users" class="w-6 h-6 text-primary-600"></i>
-            </div>
-            <p class="font-semibold text-secondary-900">فردي أو جماعي</p>
-            <p class="text-sm text-secondary-500">خيارات تناسب الجميع</p>
+          <div>
+            <p class="font-semibold text-white">ديما</p>
+            <p class="text-secondary-400 text-sm">طالبة ثانوية عامة</p>
           </div>
+        </div>
 
-          <div class="text-center p-6">
-            <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
-              <i data-lucide="map-pin" class="w-6 h-6 text-primary-600"></i>
-            </div>
-            <p class="font-semibold text-secondary-900">حضوري أو عن بعد</p>
-            <p class="text-sm text-secondary-500">حسب اختيارك</p>
+        <!-- Testimonial 3 -->
+        <div
+          class="reveal-on-scroll bg-secondary-800 rounded-3xl p-8 transition-all duration-700 opacity-0 translate-y-10"
+          style="transition-delay: 200ms;">
+          <i data-lucide="quote" class="w-10 h-10 text-primary-500 mb-4 opacity-50"></i>
+          <p class="text-secondary-200 mb-6 leading-relaxed italic text-sm">
+            "الحمد لله، أسهل امتحان! حلّيت في أول نصف ساعة وراجعت بهدوء. شكراً لك ويعطيك ألف عافية، بفضلك لم أكن حاملة
+            همّ الامتحان أبداً وكنت هادئة جداً وواثقة من إجاباتي. فخورة جداً بكوني طالبتك."
+          </p>
+          <div class="flex items-center gap-1 mb-4">
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
           </div>
+          <div>
+            <p class="font-semibold text-white">الدكتورة يارا</p>
+            <p class="text-secondary-400 text-sm">طالبة متفوقة</p>
+          </div>
+        </div>
 
-          <div class="text-center p-6">
-            <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
-              <i data-lucide="check-circle" class="w-6 h-6 text-primary-600"></i>
-            </div>
-            <p class="font-semibold text-secondary-900">60-90 دقيقة</p>
-            <p class="text-sm text-secondary-500">مدة الجلسة التعليمية</p>
+        <!-- Testimonial 4 -->
+        <div
+          class="reveal-on-scroll bg-secondary-800 rounded-3xl p-8 transition-all duration-700 opacity-0 translate-y-10"
+          style="transition-delay: 300ms;">
+          <i data-lucide="quote" class="w-10 h-10 text-primary-500 mb-4 opacity-50"></i>
+          <p class="text-secondary-200 mb-6 leading-relaxed italic text-sm">
+            "إلى أستاذنا الفاضل الذي لم يبخل علينا بعلمٍ أو نصيحة؛ شكراً لجهدك الصادق وصبرك الطويل في تبسيط أعقد المسائل
+            وتوضيح أعمق النظريات. دمت منارة للعلم تضيء طريق الطلاب وتزرع فيهم الأمل."
+          </p>
+          <div class="flex items-center gap-1 mb-4">
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+            <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-white">ريماس</p>
+            <p class="text-secondary-400 text-sm">طالبة ثانوية عامة</p>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="py-20 md:py-32 bg-secondary-900 relative overflow-hidden">
-      <div class="absolute inset-0 opacity-10">
-        <div class="absolute top-0 left-0 w-96 h-96 bg-primary-500 rounded-full blur-3xl"></div>
-        <div class="absolute bottom-0 right-0 w-96 h-96 bg-warm-500 rounded-full blur-3xl"></div>
+  <!-- Qualifications Section (Books & Publications) -->
+  <section id="qualifications" class="py-20 md:py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="reveal-on-scroll text-center mb-12 transition-all duration-700 opacity-0 translate-y-10">
+        <p class="text-primary-600 font-medium mb-3 tracking-wider uppercase text-sm">المؤلفات والمصادر</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-secondary-900 mb-4">
+          كتب ومذكرات دراسية من إعدادي
+        </h2>
+        <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
       </div>
 
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
-        <div class="reveal-on-scroll text-center mb-16 transition-all duration-700 opacity-0 translate-y-10">
-          <p class="text-primary-400 font-medium mb-3 tracking-wider uppercase text-sm">شهادات نفخر بها</p>
-          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">
-            ماذا يقول طلابنا وعائلاتهم؟
-          </h2>
-          <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-6 md:gap-8">
-          <!-- Testimonial 1 -->
-          <div class="reveal-on-scroll bg-secondary-800 rounded-3xl p-8 transition-all duration-700 opacity-0 translate-y-10" style="transition-delay: 0ms;">
-            <i data-lucide="quote" class="w-10 h-10 text-primary-500 mb-4 opacity-50"></i>
-            <p class="text-secondary-200 mb-6 leading-relaxed italic">
-              "ساهم الأستاذ محمد في تغيير نظرتي الكاملة لمادة الرياضيات. ارتفع مستواي الدراسي من تقدير مقبول إلى ممتاز في اختبارات الثانوية العامة. صبره وطريقته المبسطة في الشرح رائعة للغاية."
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        <!-- Book 1 -->
+        <div
+          class="reveal-on-scroll bg-secondary-50 border border-secondary-100 hover:border-primary-500 rounded-2xl p-6 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 group flex flex-col justify-between h-full text-center">
+          <div>
+            <!-- Book Cover Image -->
+            <div
+              class="relative overflow-hidden w-36 h-48 mx-auto rounded-xl mb-4 shadow-md group-hover:shadow-lg transition-shadow bg-secondary-100">
+              <img src="images/book-covers/chemistry-book-1.webp" alt="كتاب الكيمياء - الجزء الأول"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+            </div>
+            <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">كتاب الكيمياء - الجزء الأول</h3>
+            <p class="text-secondary-600 text-xs leading-relaxed mb-4">
+              كتاب متكامل لتبسيط مفاهيم الكيمياء الأساسية وتوضيح التفاعلات والمعادلات للمرحلة الثانوية بطرق مبسطة.
             </p>
-            <div class="flex items-center gap-1 mb-4">
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-            </div>
-            <div>
-              <p class="font-semibold text-white">إيملي تومبسون</p>
-              <p class="text-secondary-400 text-sm">طالبة ثانوية عامة</p>
-            </div>
           </div>
-
-          <!-- Testimonial 2 -->
-          <div class="reveal-on-scroll bg-secondary-800 rounded-3xl p-8 transition-all duration-700 opacity-0 translate-y-10" style="transition-delay: 100ms;">
-            <i data-lucide="quote" class="w-10 h-10 text-primary-500 mb-4 opacity-50"></i>
-            <p class="text-secondary-200 mb-6 leading-relaxed italic">
-              "لقد تضاعفت ثقة ابننا بنفسه وبقدراته منذ أن بدأ بالدراسة مع الأستاذ محمد. استطاع فهم أسلوب تعلمه وتكييف شرحه ليناسبه تماماً. يستحق كل ثانية!"
-            </p>
-            <div class="flex items-center gap-1 mb-4">
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-            </div>
-            <div>
-              <p class="font-semibold text-white">جيمس ويلسون</p>
-              <p class="text-secondary-400 text-sm">ولي أمر طالب</p>
-            </div>
+          <div class="pt-4 border-t border-secondary-100">
+            <span
+              class="inline-flex items-center gap-1.5 text-xs font-medium text-primary-600 bg-primary-50 px-3.5 py-2 rounded-full w-full justify-center">
+              <i data-lucide="info" class="w-4 h-4 shrink-0"></i>
+              <span>يطلب ورقياً من إحدى المراكز المعتمدة او بالتواصل معي على الواتس اب</span>
+            </span>
           </div>
+        </div>
 
-          <!-- Testimonial 3 -->
-          <div class="reveal-on-scroll bg-secondary-800 rounded-3xl p-8 transition-all duration-700 opacity-0 translate-y-10" style="transition-delay: 200ms;">
-            <i data-lucide="quote" class="w-10 h-10 text-primary-500 mb-4 opacity-50"></i>
-            <p class="text-secondary-200 mb-6 leading-relaxed italic">
-              "ساعدني الأستاذ محمد في الاستعداد لاختبارات القبول بالجامعة. منهجه المنظم ودعمه المستمر صنع فارقاً كبيراً في قبولي بالرغبة الأولى التي كنت أحلم بها!"
+        <!-- Book 2 -->
+        <div
+          class="reveal-on-scroll bg-secondary-50 border border-secondary-100 hover:border-primary-500 rounded-2xl p-6 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 group flex flex-col justify-between h-full text-center"
+          style="transition-delay: 100ms;">
+          <div>
+            <!-- Book Cover Image -->
+            <div
+              class="relative overflow-hidden w-36 h-48 mx-auto rounded-xl mb-4 shadow-md group-hover:shadow-lg transition-shadow bg-secondary-100">
+              <img src="images/book-covers/chemistry-books-2.webp" alt="كتاب الكيمياء - الجزء الثاني"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+            </div>
+            <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">كتاب الكيمياء - الجزء الثاني</h3>
+            <p class="text-secondary-600 text-xs leading-relaxed mb-4">
+              مرجع شامل يغطي المواضيع المتقدمة في الكيمياء العضوية والغير عضوية مع حلول نموذجية للمسائل الكيميائية.
             </p>
-            <div class="flex items-center gap-1 mb-4">
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
-              <i data-lucide="star" class="w-5 h-5 text-warm-400 fill-current"></i>
+          </div>
+          <div class="pt-4 border-t border-secondary-100">
+            <span
+              class="inline-flex items-center gap-1.5 text-xs font-medium text-primary-600 bg-primary-50 px-3.5 py-2 rounded-full w-full justify-center">
+              <i data-lucide="info" class="w-4 h-4 shrink-0"></i>
+              <span>يطلب ورقياً من إحدى المراكز المعتمدة او بالتواصل معي على الواتس اب</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Book 3 -->
+        <div
+          class="reveal-on-scroll bg-secondary-50 border border-secondary-100 hover:border-primary-500 rounded-2xl p-6 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 group flex flex-col justify-between h-full text-center"
+          style="transition-delay: 200ms;">
+          <div>
+            <!-- Book Cover Image -->
+            <div
+              class="relative overflow-hidden w-36 h-48 mx-auto rounded-xl mb-4 shadow-md group-hover:shadow-lg transition-shadow bg-secondary-100">
+              <img src="images/book-covers/chemistry-foundation.webp" alt="كتاب تأسيس الكيمياء"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
             </div>
-            <div>
-              <p class="font-semibold text-white">صوفيا رحمان</p>
-              <p class="text-secondary-400 text-sm">متقدمة للجامعة</p>
-            </div>
+            <h3 class="font-display text-lg font-semibold text-secondary-900 mb-2">كتاب تأسيس الكيمياء</h3>
+            <p class="text-secondary-600 text-xs leading-relaxed mb-4">
+              دليل التأسيس الشامل لبناء قاعدة قوية في علم الكيمياء وتأهيل الطلاب للمراحل الدراسية المتقدمة.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-secondary-100">
+            <span
+              class="inline-flex items-center gap-1.5 text-xs font-medium text-primary-600 bg-primary-50 px-3.5 py-2 rounded-full w-full justify-center">
+              <i data-lucide="info" class="w-4 h-4 shrink-0"></i>
+              <span>يطلب ورقياً من إحدى المراكز المعتمدة او بالتواصل معي على الواتس اب</span>
+            </span>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Qualifications Section (Books & Publications) -->
-    <section id="qualifications" class="py-20 md:py-24 bg-white">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="reveal-on-scroll text-center mb-12 transition-all duration-700 opacity-0 translate-y-10">
-          <p class="text-primary-600 font-medium mb-3 tracking-wider uppercase text-sm">المؤلفات والمصادر</p>
-          <h2 class="font-display text-3xl sm:text-4xl font-bold text-secondary-900 mb-4">
-            كتب ومذكرات دراسية من إعدادي
-          </h2>
-          <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <!-- Book 1 -->
-          <div class="reveal-on-scroll bg-secondary-50 border border-secondary-100 hover:border-primary-500 rounded-2xl p-6 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 group flex flex-col justify-between h-full">
-            <div>
-              <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-105 transition-transform flex-shrink-0">
-                <i data-lucide="book" class="w-6 h-6 text-primary-600"></i>
-              </div>
-              <h3 class="font-display text-lg font-semibold text-secondary-900 mb-1">كتاب تبسيط الرياضيات</h3>
-              <p class="text-[11px] text-primary-600 font-medium mb-3 flex items-center gap-1">
-                <span>PDF</span>
-                <span class="w-1 h-1 bg-secondary-300 rounded-full"></span>
-                <span>4.2 ميجابايت</span>
-              </p>
-              <p class="text-secondary-600 text-xs leading-relaxed mb-4">
-                كتاب متكامل لتبسيط منهج الرياضيات للمرحلة الثانوية وتوضيح الحلول الذكية للمسائل الصعبة.
-              </p>
-            </div>
-            <a
-              href="#"
-              download="كتاب_تبسيط_الرياضيات_محمد_الصليبي.pdf"
-              class="w-full bg-white hover:bg-primary-600 hover:text-white text-primary-600 border border-primary-100 hover:border-primary-600 py-2.5 px-4 rounded-lg text-xs font-medium transition-all flex items-center justify-center gap-2 group-hover:shadow-sm"
-            >
-              <span>تحميل الكتاب</span>
-              <i data-lucide="download" class="w-3.5 h-3.5 transition-transform group-hover:translate-y-0.5"></i>
-            </a>
-          </div>
-
-          <!-- Book 2 -->
-          <div class="reveal-on-scroll bg-secondary-50 border border-secondary-100 hover:border-primary-500 rounded-2xl p-6 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 group flex flex-col justify-between h-full" style="transition-delay: 100ms;">
-            <div>
-              <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-105 transition-transform flex-shrink-0">
-                <i data-lucide="file-text" class="w-6 h-6 text-primary-600"></i>
-              </div>
-              <h3 class="font-display text-lg font-semibold text-secondary-900 mb-1">ملخص قوانين الفيزياء</h3>
-              <p class="text-[11px] text-primary-600 font-medium mb-3 flex items-center gap-1">
-                <span>PDF</span>
-                <span class="w-1 h-1 bg-secondary-300 rounded-full"></span>
-                <span>1.8 ميجابايت</span>
-              </p>
-              <p class="text-secondary-600 text-xs leading-relaxed mb-4">
-                دليل مختصر يحتوي على كافة القوانين الفيزيائية الأساسية المقررة مع أمثلة تطبيقية وحلول سريعة.
-              </p>
-            </div>
-            <a
-              href="#"
-              download="ملخص_قوانين_الفيزياء_محمد_الصليبي.pdf"
-              class="w-full bg-white hover:bg-primary-600 hover:text-white text-primary-600 border border-primary-100 hover:border-primary-600 py-2.5 px-4 rounded-lg text-xs font-medium transition-all flex items-center justify-center gap-2 group-hover:shadow-sm"
-            >
-              <span>تحميل الملخص</span>
-              <i data-lucide="download" class="w-3.5 h-3.5 transition-transform group-hover:translate-y-0.5"></i>
-            </a>
-          </div>
-
-          <!-- Book 3 -->
-          <div class="reveal-on-scroll bg-secondary-50 border border-secondary-100 hover:border-primary-500 rounded-2xl p-6 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 group flex flex-col justify-between h-full" style="transition-delay: 200ms;">
-            <div>
-              <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-105 transition-transform flex-shrink-0">
-                <i data-lucide="book-open" class="w-6 h-6 text-primary-600"></i>
-              </div>
-              <h3 class="font-display text-lg font-semibold text-secondary-900 mb-1">مذكرة التميز في العلوم</h3>
-              <p class="text-[11px] text-primary-600 font-medium mb-3 flex items-center gap-1">
-                <span>PDF</span>
-                <span class="w-1 h-1 bg-secondary-300 rounded-full"></span>
-                <span>3.0 ميجابايت</span>
-              </p>
-              <p class="text-secondary-600 text-xs leading-relaxed mb-4">
-                أوراق عمل شاملة وتدريبات محلولة لمواضيع الكيمياء والأحياء لمساعدة الطلاب على التفوق الدراسي.
-              </p>
-            </div>
-            <a
-              href="#"
-              download="مذكرة_التميز_في_العلوم_محمد_الصليبي.pdf"
-              class="w-full bg-white hover:bg-primary-600 hover:text-white text-primary-600 border border-primary-100 hover:border-primary-600 py-2.5 px-4 rounded-lg text-xs font-medium transition-all flex items-center justify-center gap-2 group-hover:shadow-sm"
-            >
-              <span>تحميل المذكرة</span>
-              <i data-lucide="download" class="w-3.5 h-3.5 transition-transform group-hover:translate-y-0.5"></i>
-            </a>
-          </div>
-        </div>
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 md:py-32 bg-gradient-to-b from-white to-primary-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="reveal-on-scroll text-center mb-16 transition-all duration-700 opacity-0 translate-y-10">
+        <p class="text-primary-600 font-medium mb-3 tracking-wider uppercase text-sm">تواصل معي</p>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-secondary-900 mb-6">
+          ابدأ مسيرتك المتميزة اليوم
+        </h2>
+        <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
       </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 md:py-32 bg-gradient-to-b from-white to-primary-50">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="reveal-on-scroll text-center mb-16 transition-all duration-700 opacity-0 translate-y-10">
-          <p class="text-primary-600 font-medium mb-3 tracking-wider uppercase text-sm">تواصل معي</p>
-          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-secondary-900 mb-6">
-            ابدأ مسيرتك المتميزة اليوم
-          </h2>
-          <div class="w-24 h-1 bg-primary-500 mx-auto rounded-full"></div>
-        </div>
+      <div class="max-w-4xl mx-auto text-center">
+        <h3 class="font-display text-2xl sm:text-3xl font-semibold text-secondary-900 mb-4">دعنا نتواصل</h3>
+        <p class="text-secondary-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+          هل أنت مستعد لاتخاذ الخطوة الأولى؟ تواصل معي مباشرة للاستفسار وحجز حصتك الدراسية. سأقوم بالرد عليك في أقرب وقت
+          ممكن.
+        </p>
 
-        <div class="grid md:grid-cols-2 gap-8 md:gap-12">
-          <!-- Contact Info -->
-          <div class="reveal-on-scroll transition-all duration-700 opacity-0 translate-y-10">
-            <h3 class="font-display text-2xl font-semibold text-secondary-900 mb-6">دعنا نتواصل</h3>
-            <p class="text-secondary-600 mb-8 leading-relaxed">
-              هل أنت مستعد لاتخاذ الخطوة الأولى؟ أقدم استشارة أولية مجانية لمناقشة أهدافك الدراسية وكيف يمكنني مساعدتك في تحقيقها.
-            </p>
-
-            <div class="bg-emerald-50/50 border border-emerald-100 rounded-3xl p-8 relative overflow-hidden group">
-              <!-- Decorative background glow -->
-              <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-emerald-100/40 rounded-full blur-2xl"></div>
-
+        <div class="grid md:grid-cols-2 gap-6 text-right">
+          <!-- WhatsApp Contact Card -->
+          <div
+            class="bg-emerald-50/50 border border-emerald-100 rounded-3xl p-8 relative overflow-hidden group flex flex-col justify-between">
+            <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-emerald-100/40 rounded-full blur-2xl"></div>
+            <div>
               <div class="flex items-start gap-4 mb-6">
-                <div class="w-14 h-14 bg-emerald-500 rounded-2xl flex items-center justify-center text-white shadow-md shadow-emerald-500/20 group-hover:scale-105 transition-transform flex-shrink-0">
+                <div
+                  class="w-14 h-14 bg-emerald-500 rounded-2xl flex items-center justify-center text-white shadow-md shadow-emerald-500/20 group-hover:scale-105 transition-transform flex-shrink-0">
                   <i data-lucide="message-circle" class="w-7 h-7"></i>
                 </div>
                 <div>
                   <p class="text-sm text-emerald-700 font-medium mb-1">تواصل مباشر عبر واتساب</p>
-                  <h4 class="text-2xl font-bold text-secondary-900" dir="ltr">+966 50 123 4567</h4>
+                  <h4 class="text-2xl font-bold text-secondary-900" dir="ltr">+970 56 718 4649</h4>
                 </div>
               </div>
-              
               <p class="text-secondary-600 text-sm leading-relaxed mb-8">
-                يمكنك التواصل معي مباشرة وتنسيق الحصص أو طرح استفساراتك بشكل فوري وسريع عبر تطبيق واتساب. سأقوم بالرد عليك في أقرب وقت ممكن.
+                يمكنك التواصل معي مباشرة وتنسيق الحصص أو طرح استفساراتك بشكل فوري وسريع عبر تطبيق واتساب.
               </p>
-
-              <a
-                href="https://wa.me/966501234567"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-4 px-6 rounded-2xl font-medium transition-all hover:shadow-xl hover:shadow-emerald-600/20 flex items-center justify-center gap-2 group-hover:scale-[1.02]"
-              >
-                <span>ابدأ محادثة فورية الآن</span>
-                <i data-lucide="arrow-left" class="w-5 h-5"></i>
-              </a>
             </div>
+            <a href="https://wa.me/970567184649" target="_blank" rel="noopener noreferrer"
+              class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-4 px-6 rounded-2xl font-medium transition-all hover:shadow-xl hover:shadow-emerald-600/20 flex items-center justify-center gap-2 group-hover:scale-[1.02] mt-auto">
+              <span>ابدأ محادثة فورية الآن</span>
+              <i data-lucide="arrow-left" class="w-5 h-5"></i>
+            </a>
           </div>
 
-          <!-- Contact Form -->
-          <div class="reveal-on-scroll bg-white rounded-3xl p-8 shadow-xl transition-all duration-700 opacity-0 translate-y-10" style="transition-delay: 150ms;">
-            <form class="space-y-6">
-              <div>
-                <label class="block text-sm font-medium text-secondary-700 mb-2">الاسم الكامل</label>
-                <input
-                  type="text"
-                  required
-                  class="w-full px-4 py-3 rounded-xl border border-secondary-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 outline-none transition-all"
-                  placeholder="أحمد محمد"
-                />
+          <!-- Direct Call Contact Card -->
+          <div
+            class="bg-primary-50/50 border border-primary-100 rounded-3xl p-8 relative overflow-hidden group flex flex-col justify-between">
+            <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-primary-100/40 rounded-full blur-2xl"></div>
+            <div>
+              <div class="flex items-start gap-4 mb-6">
+                <div
+                  class="w-14 h-14 bg-primary-500 rounded-2xl flex items-center justify-center text-white shadow-md shadow-primary-500/20 group-hover:scale-105 transition-transform flex-shrink-0">
+                  <i data-lucide="phone" class="w-7 h-7"></i>
+                </div>
+                <div>
+                  <p class="text-sm text-primary-700 font-medium mb-1">اتصال هاتفي مباشر</p>
+                  <h4 class="text-2xl font-bold text-secondary-900" dir="ltr">0567184649</h4>
+                </div>
               </div>
-              <div>
-                <label class="block text-sm font-medium text-secondary-700 mb-2">البريد الإلكتروني</label>
-                <input
-                  type="email"
-                  required
-                  class="w-full px-4 py-3 rounded-xl border border-secondary-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 outline-none transition-all"
-                  placeholder="ahmed@example.com"
-                />
-              </div>
-              <div>
-                <label class="block text-sm font-medium text-secondary-700 mb-2">المادة أو مجال الاهتمام</label>
-                <select class="w-full px-4 py-3 rounded-xl border border-secondary-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 outline-none transition-all bg-white">
-                  <option>الرياضيات</option>
-                  <option>العلوم الطبيعية</option>
-                  <option>اللغة الإنجليزية</option>
-                  <option>مواد متعددة</option>
-                  <option>أخرى</option>
-                </select>
-              </div>
-              <div>
-                <label class="block text-sm font-medium text-secondary-700 mb-2">رسالتك</label>
-                <textarea
-                  rows="4"
-                  required
-                  class="w-full px-4 py-3 rounded-xl border border-secondary-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 outline-none transition-all resize-none"
-                  placeholder="أخبرني عن أهدافك الدراسية والصعوبات التي تواجهها..."
-                ></textarea>
-              </div>
-              <button
-                type="submit"
-                class="w-full bg-primary-600 text-white py-4 rounded-xl font-medium hover:bg-primary-700 transition-all hover:shadow-lg flex items-center justify-center gap-2"
-              >
-                إرسال الرسالة
-                <i data-lucide="arrow-left" class="w-5 h-5"></i>
-              </button>
-            </form>
+              <p class="text-secondary-600 text-sm leading-relaxed mb-8">
+                تفضل بالاتصال بي مباشرة للتحدث هاتفياً ومناقشة تفاصيل الحصص وجدول المواعيد والدروس المتاحة.
+              </p>
+            </div>
+            <a href="tel:0567184649"
+              class="w-full bg-primary-600 hover:bg-primary-700 text-white py-4 px-6 rounded-2xl font-medium transition-all hover:shadow-xl hover:shadow-primary-600/20 flex items-center justify-center gap-2 group-hover:scale-[1.02] mt-auto">
+              <span>اتصل بي الآن</span>
+              <i data-lucide="phone-call" class="w-5 h-5"></i>
+            </a>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer class="bg-secondary-900 text-white py-12">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
-          <div class="text-center md:text-right">
-            <p class="font-display text-xl font-semibold mb-2">محمد الصليبي</p>
-            <p class="text-secondary-400">معلم خصوصي</p>
-          </div>
-          <div class="flex items-center gap-6">
-            <button data-scroll-to="about" class="text-secondary-400 hover:text-white transition-colors text-sm">من أنا</button>
-            <button data-scroll-to="gallery" class="text-secondary-400 hover:text-white transition-colors text-sm">معرض الأجيال</button>
-            <button data-scroll-to="testimonials" class="text-secondary-400 hover:text-white transition-colors text-sm">آراء الطلاب</button>
-            <button data-scroll-to="qualifications" class="text-secondary-400 hover:text-white transition-colors text-sm">المؤلفات</button>
-            <button data-scroll-to="contact" class="text-secondary-400 hover:text-white transition-colors text-sm">تواصل معي</button>
-          </div>
+  <!-- Footer -->
+  <footer class="bg-secondary-900 text-white py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="text-center md:text-right">
+          <p class="font-display text-xl font-semibold mb-2">محمد الصليبي</p>
+          <p class="text-secondary-400">معلم خصوصي</p>
         </div>
-        <div class="border-t border-secondary-800 mt-8 pt-8 text-center text-secondary-500 text-sm">
-          <p>&copy; <span id="current-year">2026</span> محمد الصليبي للتعليم الخصوصي. جميع الحقوق محفوظة.</p>
+        <div class="flex items-center gap-6">
+          <button data-scroll-to="about" class="text-secondary-400 hover:text-white transition-colors text-sm">من
+            أنا</button>
+          <button data-scroll-to="gallery" class="text-secondary-400 hover:text-white transition-colors text-sm">معرض
+            الأجيال</button>
+          <button data-scroll-to="testimonials"
+            class="text-secondary-400 hover:text-white transition-colors text-sm">آراء الطلاب</button>
+          <button data-scroll-to="qualifications"
+            class="text-secondary-400 hover:text-white transition-colors text-sm">المؤلفات</button>
+          <button data-scroll-to="contact" class="text-secondary-400 hover:text-white transition-colors text-sm">تواصل
+            معي</button>
         </div>
       </div>
-    </footer>
+      <div class="border-t border-secondary-800 mt-8 pt-8 text-center text-secondary-500 text-sm">
+        <p>&copy; <span id="current-year">2026</span> محمد الصليبي للتعليم الخصوصي. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
 
-    <!-- Lucide CDN -->
-    <script src="https://unpkg.com/lucide@0.400.0/dist/umd/lucide.js"></script>
-    
-    <!-- Custom Interactions script -->
-    <script src="./script.js"></script>
-  </body>
+  <!-- Lucide CDN -->
+  <script src="https://unpkg.com/lucide@0.400.0/dist/umd/lucide.js"></script>
+
+  <!-- Custom Interactions script -->
+  <script src="./script.js"></script>
+</body>
+
 </html>
